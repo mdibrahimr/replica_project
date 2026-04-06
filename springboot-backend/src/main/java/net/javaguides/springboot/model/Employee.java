@@ -1,7 +1,7 @@
 package net.javaguides.springboot.model;
 
 import jakarta.persistence.*;
-
+import com.fasterxml.jackson.annotation.JsonProperty;
 @Entity
 @Table(name = "employees")
 public class Employee {
@@ -17,6 +17,7 @@ public class Employee {
 	private String lastName;
 	
 	@Column(name = "email_id")
+	@JsonProperty("email")
 	private String emailId;
 	
 	public Employee() {
